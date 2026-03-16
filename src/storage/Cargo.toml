@@ -15,4 +15,4 @@ log = "0.4"
 regex = "1"
 crc32fast = "1.3"
 # LZ4 compression for large values (pure Rust, compatible with Rust 1.72)
-lz4_flex = "0.10"
+lz4_flex = "0.11"
